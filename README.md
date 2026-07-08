@@ -3,7 +3,6 @@
 ## Technical Showcase & Products
 [AI-Interviewer Github](https://github.com/vinaychauhannumber/Ai-interviewer)
 
-<img width="1901" height="874" alt="Landing Page" src="https://github.com/user-attachments/assets/39ced7a0-22a4-4329-93a5-0d9991dba2c9" />
 
 ## Description
 This is a premium, highly interactive AI-powered mock interview platform designed to help job seekers practice, build confidence, and master technical and behavioral interviews. Built with **Next.js 14**, **Framer Motion** animations, **PostgreSQL** (Neon Serverless), **Drizzle ORM**, **Google Gemini AI**, and **Clerk Auth**, it delivers a state-of-the-art interview simulation.
